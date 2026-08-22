@@ -1,0 +1,1 @@
+Welcome to the 浏览器文本转二维码 wiki!
